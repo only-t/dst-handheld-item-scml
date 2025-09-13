@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+    <folder id="0" name="swap_item">
+        <file id="0" name="swap_item/swap_item-0.png" width="73" height="306" pivot_x="0.373288" pivot_y="0.342157"/>
+        <file id="1" name="swap_item/swap_item-1.png" width="116" height="345" pivot_x="0.132328" pivot_y="0.18471"/>
+        <file id="2" name="swap_item/swap_item-2.png" width="71" height="204" pivot_x="0.43662" pivot_y="0.142096"/>
+        <file id="3" name="swap_item/swap_item-3.png" width="416" height="257" pivot_x="0.502404" pivot_y="0.428733"/>
+        <file id="4" name="swap_item/swap_item-4.png" width="84" height="161" pivot_x="0.354018" pivot_y="0.5882"/>
+        <file id="5" name="swap_item/swap_item-5.png" width="132" height="258" pivot_x="0.310606" pivot_y="0.146996"/>
+        <file id="6" name="swap_item/swap_item-6.png" width="110" height="245" pivot_x="0.475" pivot_y="0.151531"/>
+        <file id="7" name="swap_item/swap_item-7.png" width="131" height="187" pivot_x="0.214695" pivot_y="0.175602"/>
+        <file id="8" name="swap_item/swap_item-8.png" width="106" height="274" pivot_x="0.285142" pivot_y="0.292609"/>
+    </folder>
+    <folder id="1" name="item">
+        <file id="0" name="item/item-0.png" width="106" height="274" pivot_x="0.179245" pivot_y="0.083942"/>
+    </folder>
+    <entity id="0" name="item">
+        <animation id="0" name="idle" length="34" interval="100">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="item-0">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

@@ -1,0 +1,21 @@
+swap_item-0 - Basic holding sprite for most if not all handheld items. Used when the animation name in the Spriter project is set to "BUILD". Also used in the "mining" animation when mining from the side.
+
+swap_item-1 - Found it only in the Cat'O'Nine Tails' anim file, it is also a holding sprite used when the animation name in the Spriter project is NOT set to "BUILD".
+
+NOTE: I don't know why #0 and #1 are dependant on the animation name being "BUILD" but keep in mind that when using a "BUILD" animation sprite switches stop working (for some reason), meaning you should only use swap_item-0 with "BUILD" when your item is not expected to use multiple sprites. So, for example, tools that use different, changing sprites during their respective actions SHOULD NOT have a animation named "BUILD".
+
+swap_item-2 - Basic sprite for when the player is crafting something and has a handheld item equipped. This item is put aside on the ground during the crafting animation and it's sprite is changed to this one. It's also used by axes during the "chopping" animation the moment the axe hits the tree.
+
+swap_item-3 - One of the sprites used in various "working" animations, e. g. chopping with an axe, mining with a pickaxe, hammering with a hammer or shoveling with a shovel. This one in particular is a smear frame during the swing for axes, pickaxes and hammers, for shovels it's a side sprite with it's end cut off to indicate that the blade is underground.
+
+swap_item-4 - One of the sprites used in the "shoveling" animation, used only by shovels, obviously. This sprite is shown when the player is shoveling either looking away from the camera or looking at it. The blade is cut off to indicate that it's underground.
+
+swap_item-5 - One of the sprites used in the "mining" and "hammering" animations, used by pickaxes and hammers. Axes and shovels typically don't use this one however they still have these in their symbols.
+
+swap_item-6 - Same as above.
+
+swap_item-7 - This one is only used by axes during the "chopping" animation. Shown when swinging towards the camera or away from it.
+
+swap_item-8 - Found this one in the Cat'O'Nine Tails' and Fire Staff's anim files, don't think this one has a use either, it's possible Klei had plans to use it as a "back" side sprite judging by the Fire Staff but left it unused. Spears use it as a ground sprite.
+
+item-0 - Simple sprite displayed when the item is laying on the ground. Holding it in a different symbol from the swap_item one is required for it to work.
